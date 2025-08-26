@@ -1,0 +1,16 @@
+ca-certificates
+sudo
+network-manager
+polkitd
+os-prober
+grub-efi-amd64-bin
+grub-pc-bin
+efibootmgr
+parted
+dosfstools
+e2fsprogs
+btrfs-progs
+lvm2
+cryptsetup
+initramfs-tools
+linux-image-amd64

@@ -1,0 +1,12 @@
+# Live desktop (GNOME)
+gnome-core
+gdm3
+gnome-terminal
+gnome-software
+gnome-control-center
+gnome-disk-utility
+network-manager-gnome
+
+# Calamares installer
+calamares
+calamares-settings-debian
