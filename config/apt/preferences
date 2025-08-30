@@ -1,0 +1,4 @@
+# Prevent gnome-tour from being installed
+Package: gnome-tour
+Pin: version *
+Pin-Priority: -1

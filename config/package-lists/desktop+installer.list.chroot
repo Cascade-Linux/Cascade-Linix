@@ -1,12 +1,45 @@
 # Live desktop (GNOME)
-gnome-core
 gdm3
+eject
+libblkid1=2.41-5
+libmount1=2.41-5
+bsdextrautils=2.41-5
+udisks2
+udev=257.7-1
+libudev1=257.7-1
+libuuid1=2.41-5
+liblastlog2-2=2.41-5
+fdisk=2.41-5
+libfdisk1=2.41-5
+gvfs
+util-linux=2.41-5
+gvfs-backends
+libsystemd-shared=257.7-1
+libsystemd0=257.7-1
+mount=2.41-5
+libsmartcols1=2.41-5
+libpam-systemd 
 gnome-terminal
-gnome-software
 gnome-control-center
 gnome-disk-utility
 network-manager-gnome
+gnome-session
+nautilus
+gnome-shell
+gnome-tweaks
+yelp
+gnome-user-docs
+adwaita-icon-theme
+gnome-icon-theme 
+gnome-settings-daemon
+gnome-backgrounds
+
 
 # Calamares installer
 calamares
 calamares-settings-debian
+
+# Remove conflicting packages
+elogind-
+libpam-elogind-
+

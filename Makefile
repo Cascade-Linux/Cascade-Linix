@@ -1,8 +1,11 @@
-LB_FLAGS=--distribution trixie --binary-image iso-hybrid \
+LB_FLAGS=--distribution trixie \
+  --binary-image iso-hybrid \
   --archive-areas "main contrib non-free-firmware" \
-  --updates true --security true --backports true \
-  --apt-recommends false \
-  --firmware-chroot true --firmware-binary true \
+  --updates true \
+  --security true \
+  --backports false \
+  --firmware-chroot true \
+  --firmware-binary true \
   --chroot-filesystem squashfs \
   --chroot-squashfs-compression-type zstd \
   --chroot-squashfs-compression-level 15 \

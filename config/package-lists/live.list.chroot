@@ -1,4 +1,5 @@
 live-boot
 live-config
 live-config-systemd
-systemd-sysv
+systemd=257.7-1
+systemd-sysv=257.7-1
