@@ -17,20 +17,27 @@ libsystemd0=257.7-1
 mount=2.41-5
 libsmartcols1=2.41-5
 libpam-systemd 
-alacritty
 gnome-control-center
-gnome-disk-utility
 network-manager-gnome
 gnome-session
-nautilus
 gnome-shell
 adwaita-icon-theme
 gnome-settings-daemon
 
-
 # Calamares installer
 calamares
 calamares-settings-debian
+
+# Extra apps
+gedit
+alacritty
+nautilus
+gnome-disk-utility
+
+
+# Virtualization
+spice-vdagent
+
 
 # Remove conflicting packages
 elogind-
