@@ -9,10 +9,10 @@ windowPlacement: center
 strings:
     productName:         Cascade GNU/Linux
     shortProductName:    Cascade
-    version:             1.0
-    shortVersion:        1.0
-    versionedName:       Cascade 1.0
-    shortVersionedName:  Cascade 1.0
+    version:             0.0
+    shortVersion:        0.0
+    versionedName:       Cascade 0.0
+    shortVersionedName:  Cascade 0.0
     bootloaderEntryName: Cascade
     productUrl:          https://debian.org
     supportUrl:          https://www.debian.org/support
@@ -24,9 +24,9 @@ sidebar: widget
 navigation: widget
 
 images:
-    productLogo:         "debian-logo.png"
-    productIcon:         "debian-logo.png"
-    productWelcome:      "welcome.png"
+    productLogo:         "cascade-logo.png"
+    productIcon:         "cascade-logo.png"
+    productWelcome:      "cascade-welcome.png"
 
 slideshow:               "show.qml"
 
